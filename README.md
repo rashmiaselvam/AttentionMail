@@ -74,4 +74,6 @@ This public-facing demonstration contains the dashboard, decision engine and syn
 
 ## Acknowledgements
 
-Group 8 capstone, Applied Data Science and Machine Learning, IITM Pravartak and TalentSprint. Technical implementation by Rashmi Ananda Selvam (as reported by the author).
+Developed and presented as part of Group 8's capstone project for the Applied Data Science and Machine Learning programme at IITM Pravartak and TalentSprint.
+
+**Technical Design and Implementation:** Rashmi Ananda Selvam
