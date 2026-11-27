@@ -60,13 +60,13 @@ This standalone dashboard uses six fictional emails, twelve manually prepared sa
 ## Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](dashboard.png)
 
 ### Reply generation and evaluation
-![Reply generation](screenshots/reply_generation.png)
+![Reply generation](reply_generation.png)
 
 ### Agentic workflow
-![Agentic workflow](screenshots/agentic_workflow.png)
+![Agentic workflow](agentic_workflow.png)
 
 ## Repository Scope
 
