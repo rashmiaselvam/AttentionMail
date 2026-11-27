@@ -1,0 +1,45 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Credentials and secrets
+.env
+.env.*
+credentials*.json
+client_secret*.json
+token*.json
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+checkpoints/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Private data
+private_data/
+raw_emails/
+personal_emails/
+gmail_exports/
+
+# Model weights and binary files
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.safetensors
+
+# Operating system files
+.DS_Store
+Thumbs.db

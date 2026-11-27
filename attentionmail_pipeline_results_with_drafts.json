@@ -1,0 +1,141 @@
+{
+  "project": "AttentionMail",
+  "saved_at": "2026-11-27T19:54:34.550894",
+  "source": "Synthetic demonstration data",
+  "email_count": 6,
+  "attention_analysis": [
+    "PRIORITY: HIGH\nACTION REQUIRED: YES\nUnread duration: 2.0 days",
+    "PRIORITY: HIGH\nACTION REQUIRED: YES\nUnread duration: 1.0 days",
+    "PRIORITY: MEDIUM\nACTION REQUIRED: YES\nUnread duration: 1.0 days",
+    "PRIORITY: MEDIUM\nACTION REQUIRED: YES\nUnread duration: 3.0 days",
+    "PRIORITY: LOW\nACTION REQUIRED: NO\nUnread duration: 0.0 days",
+    "PRIORITY: LOW\nACTION REQUIRED: NO\nUnread duration: 0.0 days"
+  ],
+  "attention_duration": [
+    {
+      "email_index": 0,
+      "is_unread": true,
+      "unread_days": 2.0,
+      "duration_label": "Recently received"
+    },
+    {
+      "email_index": 1,
+      "is_unread": true,
+      "unread_days": 1.0,
+      "duration_label": "Recently received"
+    },
+    {
+      "email_index": 2,
+      "is_unread": true,
+      "unread_days": 1.0,
+      "duration_label": "Recently received"
+    },
+    {
+      "email_index": 3,
+      "is_unread": true,
+      "unread_days": 3.0,
+      "duration_label": "Long pending"
+    },
+    {
+      "email_index": 4,
+      "is_unread": false,
+      "unread_days": 0.0,
+      "duration_label": "Recently received"
+    },
+    {
+      "email_index": 5,
+      "is_unread": true,
+      "unread_days": 0.0,
+      "duration_label": "Recently received"
+    }
+  ],
+  "combined_attention": [
+    {
+      "subject": "Urgent: Client presentation confirmation",
+      "analysis": "PRIORITY: HIGH\nACTION REQUIRED: YES\nUnread duration: 2.0 days",
+      "is_unread": true,
+      "unread_days": 2.0,
+      "duration_label": "Recently received",
+      "content_priority": "HIGH",
+      "action_required": "YES",
+      "combined_attention_status": "HIGH"
+    },
+    {
+      "subject": "Project report submission",
+      "analysis": "PRIORITY: HIGH\nACTION REQUIRED: YES\nUnread duration: 1.0 days",
+      "is_unread": true,
+      "unread_days": 1.0,
+      "duration_label": "Recently received",
+      "content_priority": "HIGH",
+      "action_required": "YES",
+      "combined_attention_status": "HIGH"
+    },
+    {
+      "subject": "Invitation to project review meeting",
+      "analysis": "PRIORITY: MEDIUM\nACTION REQUIRED: YES\nUnread duration: 1.0 days",
+      "is_unread": true,
+      "unread_days": 1.0,
+      "duration_label": "Recently received",
+      "content_priority": "MEDIUM",
+      "action_required": "YES",
+      "combined_attention_status": "MEDIUM"
+    },
+    {
+      "subject": "Request for document approval",
+      "analysis": "PRIORITY: MEDIUM\nACTION REQUIRED: YES\nUnread duration: 3.0 days",
+      "is_unread": true,
+      "unread_days": 3.0,
+      "duration_label": "Long pending",
+      "content_priority": "MEDIUM",
+      "action_required": "YES",
+      "combined_attention_status": "MEDIUM"
+    },
+    {
+      "subject": "Monthly technology newsletter",
+      "analysis": "PRIORITY: LOW\nACTION REQUIRED: NO\nUnread duration: 0.0 days",
+      "is_unread": false,
+      "unread_days": 0.0,
+      "duration_label": "Recently received",
+      "content_priority": "LOW",
+      "action_required": "NO",
+      "combined_attention_status": "LOW"
+    },
+    {
+      "subject": "Congratulations! Claim your reward",
+      "analysis": "PRIORITY: LOW\nACTION REQUIRED: NO\nUnread duration: 0.0 days",
+      "is_unread": true,
+      "unread_days": 0.0,
+      "duration_label": "Recently received",
+      "content_priority": "LOW",
+      "action_required": "NO",
+      "combined_attention_status": "LOW"
+    }
+  ],
+  "reply_results": {
+    "0": {
+      "Professional": "Thank you for reaching out. I confirm my availability for the client presentation.",
+      "Friendly": "Thanks for checking! I'll be available for the presentation.",
+      "Concise": "Confirmed. I will attend."
+    },
+    "1": {
+      "Professional": "Thank you for the reminder. I will submit the final report before the specified deadline.",
+      "Friendly": "Thanks for the reminder! I'll send the report on time.",
+      "Concise": "The report will be submitted on time."
+    },
+    "2": {
+      "Professional": "Thank you for the invitation. I am available for the proposed project review meeting.",
+      "Friendly": "Sounds good! I'll join the project review.",
+      "Concise": "Available for the meeting."
+    },
+    "3": {
+      "Professional": "Thank you for sharing the proposal. I will review the document and provide my feedback.",
+      "Friendly": "Thanks for sending this over! I'll review it shortly.",
+      "Concise": "I will review and respond."
+    }
+  },
+  "gmail_draft_results": {
+    "saved_at": "2026-11-27T19:54:34.550914",
+    "total_eligible_emails": 4,
+    "verification_results": []
+  }
+}

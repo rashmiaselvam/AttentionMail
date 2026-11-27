@@ -1,0 +1,172 @@
+[
+  {
+    "email_index": 0,
+    "subject": "Urgent: Client presentation confirmation",
+    "selected_tools": [
+      "review_email",
+      "review_reply_options",
+      "prepare_calendar_candidate"
+    ],
+    "tool_results": {
+      "review_email": {
+        "subject": "Urgent: Client presentation confirmation",
+        "analysis": "PRIORITY: HIGH\nACTION REQUIRED: YES\nUnread duration: 2.0 days",
+        "priority": "HIGH",
+        "action_required": "YES",
+        "unread_days": 2.0
+      },
+      "review_reply_options": {
+        "subject": "Urgent: Client presentation confirmation",
+        "recommended_style": "Professional",
+        "reply_options": [
+          "Professional",
+          "Friendly",
+          "Concise"
+        ],
+        "gemma_score": 5,
+        "sent_automatically": false
+      },
+      "prepare_calendar_candidate": {
+        "subject": "Urgent: Client presentation confirmation",
+        "calendar_candidate": true,
+        "requires_user_confirmation": true,
+        "event_created": false
+      }
+    },
+    "source": "Synthetic demonstration"
+  },
+  {
+    "email_index": 1,
+    "subject": "Project report submission",
+    "selected_tools": [
+      "review_email",
+      "review_reply_options",
+      "prepare_followup_reminder"
+    ],
+    "tool_results": {
+      "review_email": {
+        "subject": "Project report submission",
+        "analysis": "PRIORITY: HIGH\nACTION REQUIRED: YES\nUnread duration: 1.0 days",
+        "priority": "HIGH",
+        "action_required": "YES",
+        "unread_days": 1.0
+      },
+      "review_reply_options": {
+        "subject": "Project report submission",
+        "recommended_style": "Professional",
+        "reply_options": [
+          "Professional",
+          "Friendly",
+          "Concise"
+        ],
+        "gemma_score": 5,
+        "sent_automatically": false
+      },
+      "prepare_followup_reminder": {
+        "subject": "Project report submission",
+        "reminder_candidate": true,
+        "dashboard_only": true,
+        "external_notification_sent": false
+      }
+    },
+    "source": "Synthetic demonstration"
+  },
+  {
+    "email_index": 3,
+    "subject": "Request for document approval",
+    "selected_tools": [
+      "review_email",
+      "review_reply_options"
+    ],
+    "tool_results": {
+      "review_email": {
+        "subject": "Request for document approval",
+        "analysis": "PRIORITY: MEDIUM\nACTION REQUIRED: YES\nUnread duration: 3.0 days",
+        "priority": "MEDIUM",
+        "action_required": "YES",
+        "unread_days": 3.0
+      },
+      "review_reply_options": {
+        "subject": "Request for document approval",
+        "recommended_style": "Professional",
+        "reply_options": [
+          "Professional",
+          "Friendly",
+          "Concise"
+        ],
+        "gemma_score": 5,
+        "sent_automatically": false
+      }
+    },
+    "source": "Synthetic demonstration"
+  },
+  {
+    "email_index": 2,
+    "subject": "Invitation to project review meeting",
+    "selected_tools": [
+      "review_email",
+      "review_reply_options",
+      "prepare_calendar_candidate"
+    ],
+    "tool_results": {
+      "review_email": {
+        "subject": "Invitation to project review meeting",
+        "analysis": "PRIORITY: MEDIUM\nACTION REQUIRED: YES\nUnread duration: 1.0 days",
+        "priority": "MEDIUM",
+        "action_required": "YES",
+        "unread_days": 1.0
+      },
+      "review_reply_options": {
+        "subject": "Invitation to project review meeting",
+        "recommended_style": "Professional",
+        "reply_options": [
+          "Professional",
+          "Friendly",
+          "Concise"
+        ],
+        "gemma_score": 5,
+        "sent_automatically": false
+      },
+      "prepare_calendar_candidate": {
+        "subject": "Invitation to project review meeting",
+        "calendar_candidate": true,
+        "requires_user_confirmation": true,
+        "event_created": false
+      }
+    },
+    "source": "Synthetic demonstration"
+  },
+  {
+    "email_index": 4,
+    "subject": "Monthly technology newsletter",
+    "selected_tools": [
+      "review_email"
+    ],
+    "tool_results": {
+      "review_email": {
+        "subject": "Monthly technology newsletter",
+        "analysis": "PRIORITY: LOW\nACTION REQUIRED: NO\nUnread duration: 0.0 days",
+        "priority": "LOW",
+        "action_required": "NO",
+        "unread_days": 0.0
+      }
+    },
+    "source": "Synthetic demonstration"
+  },
+  {
+    "email_index": 5,
+    "subject": "Congratulations! Claim your reward",
+    "selected_tools": [
+      "flag_possible_spam"
+    ],
+    "tool_results": {
+      "flag_possible_spam": {
+        "subject": "Congratulations! Claim your reward",
+        "classification": "spam",
+        "requires_review": true,
+        "email_deleted": false
+      }
+    },
+    "source": "Synthetic demonstration"
+  }
+]

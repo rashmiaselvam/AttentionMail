@@ -1,0 +1,151 @@
+[
+  {
+    "email_index": 0,
+    "subject": "Urgent: Client presentation confirmation",
+    "priority": "HIGH",
+    "priority_rank": 3,
+    "action_required": true,
+    "unread_days": 2.0,
+    "recommended_action": "REVIEW_REPLY_OPTIONS",
+    "reason": "Reply options exist; review the preferred draft before creating or sending.",
+    "available_reply_styles": [
+      "Professional",
+      "Friendly",
+      "Concise"
+    ],
+    "recommended_reply_style": "Professional",
+    "gemma_overall_quality": 5,
+    "verified_draft_exists": false,
+    "draft_id": null,
+    "calendar_candidate": true,
+    "calendar_note": "Possible calendar relevance; inspect the email and confirm details.",
+    "requires_user_confirmation": true,
+    "selected_tools": [
+      "review_email",
+      "review_reply_options",
+      "prepare_calendar_candidate"
+    ]
+  },
+  {
+    "email_index": 1,
+    "subject": "Project report submission",
+    "priority": "HIGH",
+    "priority_rank": 3,
+    "action_required": true,
+    "unread_days": 1.0,
+    "recommended_action": "REVIEW_REPLY_OPTIONS",
+    "reason": "Reply options exist; review the preferred draft before creating or sending.",
+    "available_reply_styles": [
+      "Professional",
+      "Friendly",
+      "Concise"
+    ],
+    "recommended_reply_style": "Professional",
+    "gemma_overall_quality": 5,
+    "verified_draft_exists": false,
+    "draft_id": null,
+    "calendar_candidate": false,
+    "calendar_note": null,
+    "requires_user_confirmation": true,
+    "selected_tools": [
+      "review_email",
+      "review_reply_options",
+      "prepare_followup_reminder"
+    ]
+  },
+  {
+    "email_index": 3,
+    "subject": "Request for document approval",
+    "priority": "MEDIUM",
+    "priority_rank": 2,
+    "action_required": true,
+    "unread_days": 3.0,
+    "recommended_action": "REVIEW_REPLY_OPTIONS",
+    "reason": "Reply options exist; review the preferred draft before creating or sending.",
+    "available_reply_styles": [
+      "Professional",
+      "Friendly",
+      "Concise"
+    ],
+    "recommended_reply_style": "Professional",
+    "gemma_overall_quality": 5,
+    "verified_draft_exists": false,
+    "draft_id": null,
+    "calendar_candidate": false,
+    "calendar_note": null,
+    "requires_user_confirmation": true,
+    "selected_tools": [
+      "review_email",
+      "review_reply_options"
+    ]
+  },
+  {
+    "email_index": 2,
+    "subject": "Invitation to project review meeting",
+    "priority": "MEDIUM",
+    "priority_rank": 2,
+    "action_required": true,
+    "unread_days": 1.0,
+    "recommended_action": "REVIEW_REPLY_OPTIONS",
+    "reason": "Reply options exist; review the preferred draft before creating or sending.",
+    "available_reply_styles": [
+      "Professional",
+      "Friendly",
+      "Concise"
+    ],
+    "recommended_reply_style": "Professional",
+    "gemma_overall_quality": 5,
+    "verified_draft_exists": false,
+    "draft_id": null,
+    "calendar_candidate": true,
+    "calendar_note": "Possible calendar relevance; inspect the email and confirm details.",
+    "requires_user_confirmation": true,
+    "selected_tools": [
+      "review_email",
+      "review_reply_options",
+      "prepare_calendar_candidate"
+    ]
+  },
+  {
+    "email_index": 4,
+    "subject": "Monthly technology newsletter",
+    "priority": "LOW",
+    "priority_rank": 1,
+    "action_required": false,
+    "unread_days": 0.0,
+    "recommended_action": "MONITOR",
+    "reason": "No response action was identified by the existing analysis.",
+    "available_reply_styles": [],
+    "recommended_reply_style": null,
+    "gemma_overall_quality": null,
+    "verified_draft_exists": false,
+    "draft_id": null,
+    "calendar_candidate": false,
+    "calendar_note": null,
+    "requires_user_confirmation": true,
+    "selected_tools": [
+      "review_email"
+    ]
+  },
+  {
+    "email_index": 5,
+    "subject": "Congratulations! Claim your reward",
+    "priority": "LOW",
+    "priority_rank": 1,
+    "action_required": false,
+    "unread_days": 0.0,
+    "recommended_action": "MONITOR",
+    "reason": "No response action was identified by the existing analysis.",
+    "available_reply_styles": [],
+    "recommended_reply_style": null,
+    "gemma_overall_quality": null,
+    "verified_draft_exists": false,
+    "draft_id": null,
+    "calendar_candidate": false,
+    "calendar_note": null,
+    "requires_user_confirmation": true,
+    "selected_tools": [
+      "flag_possible_spam"
+    ]
+  }
+]

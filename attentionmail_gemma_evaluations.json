@@ -1,0 +1,145 @@
+{
+  "project": "AttentionMail",
+  "saved_at": "2026-11-27T19:55:06.609635",
+  "model": "Simulated evaluation - no model executed",
+  "evaluation_count": 12,
+  "score_scale": "1-5 (illustrative)",
+  "criteria": [
+    "relevance",
+    "faithfulness",
+    "action_alignment",
+    "professionalism",
+    "conciseness",
+    "overall_quality"
+  ],
+  "results": {
+    "0": {
+      "Professional": {
+        "relevance": 5,
+        "faithfulness": 5,
+        "action_alignment": 5,
+        "professionalism": 5,
+        "conciseness": 4,
+        "overall_quality": 5,
+        "reason": "Illustrative evaluation for synthetic demo.",
+        "evaluation_status": "Simulated"
+      },
+      "Friendly": {
+        "relevance": 5,
+        "faithfulness": 5,
+        "action_alignment": 5,
+        "professionalism": 4,
+        "conciseness": 4,
+        "overall_quality": 4,
+        "reason": "Illustrative evaluation for synthetic demo.",
+        "evaluation_status": "Simulated"
+      },
+      "Concise": {
+        "relevance": 4,
+        "faithfulness": 5,
+        "action_alignment": 5,
+        "professionalism": 4,
+        "conciseness": 5,
+        "overall_quality": 4,
+        "reason": "Illustrative evaluation for synthetic demo.",
+        "evaluation_status": "Simulated"
+      }
+    },
+    "1": {
+      "Professional": {
+        "relevance": 5,
+        "faithfulness": 5,
+        "action_alignment": 5,
+        "professionalism": 5,
+        "conciseness": 4,
+        "overall_quality": 5,
+        "reason": "Illustrative evaluation for synthetic demo.",
+        "evaluation_status": "Simulated"
+      },
+      "Friendly": {
+        "relevance": 5,
+        "faithfulness": 5,
+        "action_alignment": 5,
+        "professionalism": 4,
+        "conciseness": 4,
+        "overall_quality": 4,
+        "reason": "Illustrative evaluation for synthetic demo.",
+        "evaluation_status": "Simulated"
+      },
+      "Concise": {
+        "relevance": 4,
+        "faithfulness": 5,
+        "action_alignment": 5,
+        "professionalism": 4,
+        "conciseness": 5,
+        "overall_quality": 4,
+        "reason": "Illustrative evaluation for synthetic demo.",
+        "evaluation_status": "Simulated"
+      }
+    },
+    "2": {
+      "Professional": {
+        "relevance": 5,
+        "faithfulness": 5,
+        "action_alignment": 5,
+        "professionalism": 5,
+        "conciseness": 4,
+        "overall_quality": 5,
+        "reason": "Illustrative evaluation for synthetic demo.",
+        "evaluation_status": "Simulated"
+      },
+      "Friendly": {
+        "relevance": 5,
+        "faithfulness": 5,
+        "action_alignment": 5,
+        "professionalism": 4,
+        "conciseness": 4,
+        "overall_quality": 4,
+        "reason": "Illustrative evaluation for synthetic demo.",
+        "evaluation_status": "Simulated"
+      },
+      "Concise": {
+        "relevance": 4,
+        "faithfulness": 5,
+        "action_alignment": 5,
+        "professionalism": 4,
+        "conciseness": 5,
+        "overall_quality": 4,
+        "reason": "Illustrative evaluation for synthetic demo.",
+        "evaluation_status": "Simulated"
+      }
+    },
+    "3": {
+      "Professional": {
+        "relevance": 5,
+        "faithfulness": 5,
+        "action_alignment": 5,
+        "professionalism": 5,
+        "conciseness": 4,
+        "overall_quality": 5,
+        "reason": "Illustrative evaluation for synthetic demo.",
+        "evaluation_status": "Simulated"
+      },
+      "Friendly": {
+        "relevance": 5,
+        "faithfulness": 5,
+        "action_alignment": 5,
+        "professionalism": 4,
+        "conciseness": 4,
+        "overall_quality": 4,
+        "reason": "Illustrative evaluation for synthetic demo.",
+        "evaluation_status": "Simulated"
+      },
+      "Concise": {
+        "relevance": 4,
+        "faithfulness": 5,
+        "action_alignment": 5,
+        "professionalism": 4,
+        "conciseness": 5,
+        "overall_quality": 4,
+        "reason": "Illustrative evaluation for synthetic demo.",
+        "evaluation_status": "Simulated"
+      }
+    }
+  }
+}
