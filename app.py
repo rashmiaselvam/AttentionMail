@@ -1,4 +1,3 @@
-
 import json
 import html
 import re
@@ -23,8 +22,8 @@ st.set_page_config(
 BASE_DIR = Path(__file__).resolve().parent
 
 st.info(
-    "DEMO MODE | Synthetic emails, sample replies and "
-    "simulated LLM evaluations. No live Gmail connection."
+    "DEMO MODE | Fictional emails with saved replies and Gemma scores "
+    "from the project run. No live Gmail connection or model calls."
 )
 
 
