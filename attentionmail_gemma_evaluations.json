@@ -1,9 +1,9 @@
 {
   "project": "AttentionMail",
-  "saved_at": "2026-11-27T19:55:06.609635",
-  "model": "Simulated evaluation - no model executed",
-  "evaluation_count": 12,
-  "score_scale": "1-5 (illustrative)",
+  "saved_at": "2026-10-23T14:58:53.774107+00:00",
+  "model": "google/gemma-2b-it",
+  "evaluation_count": 18,
+  "score_scale": "1-5",
   "criteria": [
     "relevance",
     "faithfulness",
@@ -15,130 +15,194 @@
   "results": {
     "0": {
       "Professional": {
-        "relevance": 5,
-        "faithfulness": 5,
-        "action_alignment": 5,
-        "professionalism": 5,
-        "conciseness": 4,
-        "overall_quality": 5,
-        "reason": "Illustrative evaluation for synthetic demo.",
-        "evaluation_status": "Simulated"
+        "relevance": 4,
+        "faithfulness": 4,
+        "action_alignment": 4,
+        "professionalism": 4,
+        "conciseness": 5,
+        "overall_quality": 4,
+        "reason": "The reply is relevant, factually correct, aligns with the intent, is professional, and is concise. It provides a clear and concise explanation of the missing information.",
+        "evaluation_status": "SUCCESS"
       },
       "Friendly": {
         "relevance": 5,
         "faithfulness": 5,
         "action_alignment": 5,
-        "professionalism": 4,
-        "conciseness": 4,
-        "overall_quality": 4,
-        "reason": "Illustrative evaluation for synthetic demo.",
-        "evaluation_status": "Simulated"
-      },
-      "Concise": {
-        "relevance": 4,
-        "faithfulness": 5,
-        "action_alignment": 5,
-        "professionalism": 4,
-        "conciseness": 5,
-        "overall_quality": 4,
-        "reason": "Illustrative evaluation for synthetic demo.",
-        "evaluation_status": "Simulated"
-      }
-    },
-    "1": {
-      "Professional": {
-        "relevance": 5,
-        "faithfulness": 5,
-        "action_alignment": 5,
         "professionalism": 5,
-        "conciseness": 4,
+        "conciseness": 5,
         "overall_quality": 5,
-        "reason": "Illustrative evaluation for synthetic demo.",
-        "evaluation_status": "Simulated"
-      },
-      "Friendly": {
-        "relevance": 5,
-        "faithfulness": 5,
-        "action_alignment": 5,
-        "professionalism": 4,
-        "conciseness": 4,
-        "overall_quality": 4,
-        "reason": "Illustrative evaluation for synthetic demo.",
-        "evaluation_status": "Simulated"
+        "reason": "The reply clearly addresses the original email, provides a specific timeframe, and expresses willingness to proceed.",
+        "evaluation_status": "SUCCESS"
       },
       "Concise": {
         "relevance": 4,
-        "faithfulness": 5,
-        "action_alignment": 5,
+        "faithfulness": 4,
+        "action_alignment": 4,
         "professionalism": 4,
         "conciseness": 5,
         "overall_quality": 4,
-        "reason": "Illustrative evaluation for synthetic demo.",
-        "evaluation_status": "Simulated"
+        "reason": "The reply is relevant, factually correct, aligns with the intent, is professional, and is concise.",
+        "evaluation_status": "SUCCESS"
       }
     },
     "2": {
       "Professional": {
-        "relevance": 5,
-        "faithfulness": 5,
-        "action_alignment": 5,
-        "professionalism": 5,
-        "conciseness": 4,
-        "overall_quality": 5,
-        "reason": "Illustrative evaluation for synthetic demo.",
-        "evaluation_status": "Simulated"
-      },
-      "Friendly": {
-        "relevance": 5,
-        "faithfulness": 5,
-        "action_alignment": 5,
-        "professionalism": 4,
-        "conciseness": 4,
-        "overall_quality": 4,
-        "reason": "Illustrative evaluation for synthetic demo.",
-        "evaluation_status": "Simulated"
-      },
-      "Concise": {
         "relevance": 4,
-        "faithfulness": 5,
-        "action_alignment": 5,
+        "faithfulness": 4,
+        "action_alignment": 4,
         "professionalism": 4,
         "conciseness": 5,
         "overall_quality": 4,
-        "reason": "Illustrative evaluation for synthetic demo.",
-        "evaluation_status": "Simulated"
+        "reason": "The reply clearly addresses the original email, provides a concise explanation of the issue, and aligns with the intended response intent.",
+        "evaluation_status": "SUCCESS"
+      },
+      "Friendly": {
+        "relevance": 4,
+        "faithfulness": 4,
+        "action_alignment": 4,
+        "professionalism": 4,
+        "conciseness": 5,
+        "overall_quality": 4,
+        "reason": "The reply clearly addresses the original email, provides a concise explanation of the issue, and aligns with the intended response intent.",
+        "evaluation_status": "SUCCESS"
+      },
+      "Concise": {
+        "relevance": 4,
+        "faithfulness": 4,
+        "action_alignment": 4,
+        "professionalism": 4,
+        "conciseness": 5,
+        "overall_quality": 4,
+        "reason": "The reply clearly addresses the original email, provides a concise explanation of the issue, and aligns with the intended response intent.",
+        "evaluation_status": "SUCCESS"
       }
     },
-    "3": {
+    "4": {
       "Professional": {
-        "relevance": 5,
-        "faithfulness": 5,
-        "action_alignment": 5,
-        "professionalism": 5,
-        "conciseness": 4,
-        "overall_quality": 5,
-        "reason": "Illustrative evaluation for synthetic demo.",
-        "evaluation_status": "Simulated"
-      },
-      "Friendly": {
-        "relevance": 5,
-        "faithfulness": 5,
-        "action_alignment": 5,
-        "professionalism": 4,
-        "conciseness": 4,
-        "overall_quality": 4,
-        "reason": "Illustrative evaluation for synthetic demo.",
-        "evaluation_status": "Simulated"
-      },
-      "Concise": {
         "relevance": 4,
-        "faithfulness": 5,
-        "action_alignment": 5,
+        "faithfulness": 4,
+        "action_alignment": 4,
         "professionalism": 4,
         "conciseness": 5,
         "overall_quality": 4,
-        "reason": "Illustrative evaluation for synthetic demo.",
-        "evaluation_status": "Simulated"
+        "reason": "The reply clearly addresses the original email, confirms the receipt of the request, and provides a concise justification for the request being left unchanged.",
+        "evaluation_status": "SUCCESS"
+      },
+      "Friendly": {
+        "relevance": 4,
+        "faithfulness": 4,
+        "action_alignment": 4,
+        "professionalism": 4,
+        "conciseness": 5,
+        "overall_quality": 4,
+        "reason": "The reply clearly addresses the original email, confirms the receipt of the request, and provides a concise explanation of the next steps.",
+        "evaluation_status": "SUCCESS"
+      },
+      "Concise": {
+        "relevance": 4,
+        "faithfulness": 4,
+        "action_alignment": 4,
+        "professionalism": 4,
+        "conciseness": 5,
+        "overall_quality": 4,
+        "reason": "The reply clearly addresses the original email, confirms the receipt of the request, and provides a concise response.",
+        "evaluation_status": "SUCCESS"
+      }
+    },
+    "5": {
+      "Professional": {
+        "relevance": 4,
+        "faithfulness": 4,
+        "action_alignment": 4,
+        "professionalism": 5,
+        "conciseness": 5,
+        "overall_quality": 4,
+        "reason": "The reply addresses the original email's suggestion, provides a clear example, and aligns with the intent to improve the presentation.",
+        "evaluation_status": "SUCCESS"
+      },
+      "Friendly": {
+        "relevance": 4,
+        "faithfulness": 4,
+        "action_alignment": 4,
+        "professionalism": 5,
+        "conciseness": 5,
+        "overall_quality": 4,
+        "reason": "The reply addresses the original email's concern, provides a clear and concise explanation, and aligns with the intent of the response.",
+        "evaluation_status": "SUCCESS"
+      },
+      "Concise": {
+        "relevance": 4,
+        "faithfulness": 4,
+        "action_alignment": 4,
+        "professionalism": 5,
+        "conciseness": 5,
+        "overall_quality": 4,
+        "reason": "The reply addresses the original email's concern, provides a clear example, and aligns with the intent to update the slides.",
+        "evaluation_status": "SUCCESS"
+      }
+    },
+    "7": {
+      "Professional": {
+        "relevance": 4,
+        "faithfulness": 4,
+        "action_alignment": 4,
+        "professionalism": 4,
+        "conciseness": 5,
+        "overall_quality": 4,
+        "reason": "The reply clearly addresses the original email, provides relevant details, aligns with the intent, and is concise and professional.",
+        "evaluation_status": "SUCCESS"
+      },
+      "Friendly": {
+        "relevance": 4,
+        "faithfulness": 4,
+        "action_alignment": 4,
+        "professionalism": 4,
+        "conciseness": 5,
+        "overall_quality": 4,
+        "reason": "The reply clearly addresses the original email, provides relevant details, aligns with the intent, and is concise and professional.",
+        "evaluation_status": "SUCCESS"
+      },
+      "Concise": {
+        "relevance": 4,
+        "faithfulness": 4,
+        "action_alignment": 4,
+        "professionalism": 4,
+        "conciseness": 5,
+        "overall_quality": 4,
+        "reason": "The reply clearly addresses the original email, provides relevant details, aligns with the intent, and is concise and professional.",
+        "evaluation_status": "SUCCESS"
+      }
+    },
+    "8": {
+      "Professional": {
+        "relevance": 4,
+        "faithfulness": 4,
+        "action_alignment": 4,
+        "professionalism": 4,
+        "conciseness": 5,
+        "overall_quality": 4,
+        "reason": "The reply clearly addresses the original email, provides the requested document, and adheres to the response intent.",
+        "evaluation_status": "SUCCESS"
+      },
+      "Friendly": {
+        "relevance": 4,
+        "faithfulness": 4,
+        "action_alignment": 4,
+        "professionalism": 4,
+        "conciseness": 5,
+        "overall_quality": 4,
+        "reason": "The reply clearly addresses the original email, provides the requested document, and adheres to the response intent.",
+        "evaluation_status": "SUCCESS"
+      },
+      "Concise": {
+        "relevance": 4,
+        "faithfulness": 4,
+        "action_alignment": 4,
+        "professionalism": 4,
+        "conciseness": 5,
+        "overall_quality": 4,
+        "reason": "The reply clearly addresses the original email, provides the requested results, and adheres to the response intent.",
+        "evaluation_status": "SUCCESS"
       }
     }
   }

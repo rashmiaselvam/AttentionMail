@@ -1,172 +1,292 @@
 [
   {
-    "email_index": 0,
-    "subject": "Urgent: Client presentation confirmation",
+    "email_index": 8,
+    "subject": "Final Project Report Request",
     "selected_tools": [
       "review_email",
-      "review_reply_options",
-      "prepare_calendar_candidate"
+      "review_existing_draft"
     ],
     "tool_results": {
       "review_email": {
-        "subject": "Urgent: Client presentation confirmation",
-        "analysis": "PRIORITY: HIGH\nACTION REQUIRED: YES\nUnread duration: 2.0 days",
+        "subject": "Final Project Report Request",
+        "analysis": "Type: ACTION REQUIRED\nPriority: HIGH\nAction Required: YES\nDeadline: October 23\nKey Request: Send me the final project report with results section and conclusion included by tomorrow, October 23.\nReason: The email requests a specific document to be sent by a given date, indicating an action is required.",
         "priority": "HIGH",
         "action_required": "YES",
-        "unread_days": 2.0
+        "unread_days": 1.829
       },
-      "review_reply_options": {
-        "subject": "Urgent: Client presentation confirmation",
+      "review_existing_draft": {
+        "subject": "Final Project Report Request",
+        "draft_status": "VERIFIED",
+        "draft_id_present": true,
         "recommended_style": "Professional",
+        "gemma_score": 4,
         "reply_options": [
           "Professional",
           "Friendly",
           "Concise"
         ],
+        "sent_automatically": false
+      }
+    }
+  },
+  {
+    "email_index": 0,
+    "subject": "Urgent: Please Confirm the Client Presentation",
+    "selected_tools": [
+      "review_email",
+      "review_existing_draft",
+      "review_calendar_candidate"
+    ],
+    "tool_results": {
+      "review_email": {
+        "subject": "Urgent: Please Confirm the Client Presentation",
+        "analysis": "Type: ACTION REQUIRED\nPriority: HIGH\nAction Required: YES\nDeadline: 5:00 PM today\nKey Request: Please confirm your availability to present the project results by 5:00 PM today.\nReason: The email requires a response to confirm the presenter's availability, which is urgent due to the tight deadline of 5:00 PM today.",
+        "priority": "HIGH",
+        "action_required": "YES",
+        "unread_days": 1.823
+      },
+      "review_existing_draft": {
+        "subject": "Urgent: Please Confirm the Client Presentation",
+        "draft_status": "VERIFIED",
+        "draft_id_present": true,
+        "recommended_style": "Friendly",
         "gemma_score": 5,
+        "reply_options": [
+          "Professional",
+          "Friendly",
+          "Concise"
+        ],
         "sent_automatically": false
       },
-      "prepare_calendar_candidate": {
-        "subject": "Urgent: Client presentation confirmation",
-        "calendar_candidate": true,
-        "requires_user_confirmation": true,
+      "review_calendar_candidate": {
+        "candidate": true,
+        "note": "Calendar relevance flagged; manual confirmation required.",
         "event_created": false
       }
-    },
-    "source": "Synthetic demonstration"
-  },
-  {
-    "email_index": 1,
-    "subject": "Project report submission",
-    "selected_tools": [
-      "review_email",
-      "review_reply_options",
-      "prepare_followup_reminder"
-    ],
-    "tool_results": {
-      "review_email": {
-        "subject": "Project report submission",
-        "analysis": "PRIORITY: HIGH\nACTION REQUIRED: YES\nUnread duration: 1.0 days",
-        "priority": "HIGH",
-        "action_required": "YES",
-        "unread_days": 1.0
-      },
-      "review_reply_options": {
-        "subject": "Project report submission",
-        "recommended_style": "Professional",
-        "reply_options": [
-          "Professional",
-          "Friendly",
-          "Concise"
-        ],
-        "gemma_score": 5,
-        "sent_automatically": false
-      },
-      "prepare_followup_reminder": {
-        "subject": "Project report submission",
-        "reminder_candidate": true,
-        "dashboard_only": true,
-        "external_notification_sent": false
-      }
-    },
-    "source": "Synthetic demonstration"
-  },
-  {
-    "email_index": 3,
-    "subject": "Request for document approval",
-    "selected_tools": [
-      "review_email",
-      "review_reply_options"
-    ],
-    "tool_results": {
-      "review_email": {
-        "subject": "Request for document approval",
-        "analysis": "PRIORITY: MEDIUM\nACTION REQUIRED: YES\nUnread duration: 3.0 days",
-        "priority": "MEDIUM",
-        "action_required": "YES",
-        "unread_days": 3.0
-      },
-      "review_reply_options": {
-        "subject": "Request for document approval",
-        "recommended_style": "Professional",
-        "reply_options": [
-          "Professional",
-          "Friendly",
-          "Concise"
-        ],
-        "gemma_score": 5,
-        "sent_automatically": false
-      }
-    },
-    "source": "Synthetic demonstration"
+    }
   },
   {
     "email_index": 2,
-    "subject": "Invitation to project review meeting",
+    "subject": "Invoice Overdue Reminder - INV - 2048 - 12,500",
     "selected_tools": [
       "review_email",
-      "review_reply_options",
-      "prepare_calendar_candidate"
+      "review_existing_draft"
     ],
     "tool_results": {
       "review_email": {
-        "subject": "Invitation to project review meeting",
-        "analysis": "PRIORITY: MEDIUM\nACTION REQUIRED: YES\nUnread duration: 1.0 days",
-        "priority": "MEDIUM",
+        "subject": "Invoice Overdue Reminder - INV - 2048 - 12,500",
+        "analysis": "Type: ACTION REQUIRED\nPriority: HIGH\nAction Required: YES\nDeadline: October 24\nKey Request: Please arrange payment by October 24 or contact the accounts team if the payment has already been made.\nReason: The email contains a clear request for payment within a specified deadline, indicating an action is required.",
+        "priority": "HIGH",
         "action_required": "YES",
-        "unread_days": 1.0
+        "unread_days": 1.825
       },
-      "review_reply_options": {
-        "subject": "Invitation to project review meeting",
+      "review_existing_draft": {
+        "subject": "Invoice Overdue Reminder - INV - 2048 - 12,500",
+        "draft_status": "VERIFIED",
+        "draft_id_present": true,
         "recommended_style": "Professional",
+        "gemma_score": 4,
         "reply_options": [
           "Professional",
           "Friendly",
           "Concise"
         ],
-        "gemma_score": 5,
         "sent_automatically": false
-      },
-      "prepare_calendar_candidate": {
-        "subject": "Invitation to project review meeting",
-        "calendar_candidate": true,
-        "requires_user_confirmation": true,
-        "event_created": false
       }
-    },
-    "source": "Synthetic demonstration"
+    }
   },
   {
     "email_index": 4,
-    "subject": "Monthly technology newsletter",
+    "subject": "Reimbursement Request Confirmation",
     "selected_tools": [
-      "review_email"
+      "review_email",
+      "review_existing_draft"
     ],
     "tool_results": {
       "review_email": {
-        "subject": "Monthly technology newsletter",
-        "analysis": "PRIORITY: LOW\nACTION REQUIRED: NO\nUnread duration: 0.0 days",
-        "priority": "LOW",
-        "action_required": "NO",
-        "unread_days": 0.0
+        "subject": "Reimbursement Request Confirmation",
+        "analysis": "Type: ACTION REQUIRED\nPriority: MEDIUM\nAction Required: YES\nDeadline: Not specified\nKey Request: Confirm whether the submitted reimbursement request details are correct, then proceed with processing the request.\nReason: The email requests confirmation of the submitted details and asks for action once confirmed, indicating an action is required.",
+        "priority": "MEDIUM",
+        "action_required": "YES",
+        "unread_days": 1.826
+      },
+      "review_existing_draft": {
+        "subject": "Reimbursement Request Confirmation",
+        "draft_status": "VERIFIED",
+        "draft_id_present": true,
+        "recommended_style": "Professional",
+        "gemma_score": 4,
+        "reply_options": [
+          "Professional",
+          "Friendly",
+          "Concise"
+        ],
+        "sent_automatically": false
       }
-    },
-    "source": "Synthetic demonstration"
+    }
   },
   {
     "email_index": 5,
-    "subject": "Congratulations! Claim your reward",
+    "subject": "New Project Demo",
     "selected_tools": [
-      "flag_possible_spam"
+      "review_email",
+      "review_existing_draft",
+      "review_calendar_candidate"
     ],
     "tool_results": {
-      "flag_possible_spam": {
-        "subject": "Congratulations! Claim your reward",
-        "classification": "spam",
-        "requires_review": true,
-        "email_deleted": false
+      "review_email": {
+        "subject": "New Project Demo",
+        "analysis": "Type: ACTION REQUIRED\nPriority: MEDIUM\nAction Required: YES\nDeadline: Before the next review (exact date not specified)\nKey Request: Update the presentation slides with an example explaining how unsupported information in generated replies is handled.\nReason: Meera explicitly requests a slide update before the next review.",
+        "priority": "MEDIUM",
+        "action_required": "YES",
+        "unread_days": 1.827
+      },
+      "review_existing_draft": {
+        "subject": "New Project Demo",
+        "draft_status": "VERIFIED",
+        "draft_id_present": true,
+        "recommended_style": "Professional",
+        "gemma_score": 4,
+        "reply_options": [
+          "Professional",
+          "Friendly",
+          "Concise"
+        ],
+        "sent_automatically": false
+      },
+      "review_calendar_candidate": {
+        "candidate": true,
+        "note": "Calendar relevance flagged; manual confirmation required.",
+        "event_created": false
       }
-    },
-    "source": "Synthetic demonstration"
+    }
+  },
+  {
+    "email_index": 7,
+    "subject": "Project Review Meeting - Friday, October 23, at 11:00 AM",
+    "selected_tools": [
+      "review_email",
+      "review_existing_draft",
+      "review_calendar_candidate"
+    ],
+    "tool_results": {
+      "review_email": {
+        "subject": "Project Review Meeting - Friday, October 23, at 11:00 AM",
+        "analysis": "Type: ACTION REQUIRED\nPriority: MEDIUM\nAction Required: YES\nDeadline: October 23, 11:00 AM\nKey Request: Schedule the project review meeting and review the latest project updates before attending.\nReason: The email requests scheduling a meeting and reviewing project updates, indicating an action is required.",
+        "priority": "MEDIUM",
+        "action_required": "YES",
+        "unread_days": 1.829
+      },
+      "review_existing_draft": {
+        "subject": "Project Review Meeting - Friday, October 23, at 11:00 AM",
+        "draft_status": "VERIFIED",
+        "draft_id_present": true,
+        "recommended_style": "Professional",
+        "gemma_score": 4,
+        "reply_options": [
+          "Professional",
+          "Friendly",
+          "Concise"
+        ],
+        "sent_automatically": false
+      },
+      "review_calendar_candidate": {
+        "candidate": true,
+        "note": "Calendar relevance flagged; manual confirmation required.",
+        "event_created": false
+      }
+    }
+  },
+  {
+    "email_index": 9,
+    "subject": "Digital Health Weekly: Preparing for AI in Medicine",
+    "selected_tools": [
+      "review_email",
+      "monitor_email"
+    ],
+    "tool_results": {
+      "review_email": {
+        "subject": "Digital Health Weekly: Preparing for AI in Medicine",
+        "analysis": "Type: INFORMATIONAL\nPriority: MEDIUM\nAction Required: NO\nDeadline: Not specified\nKey Request: None detected\nReason: The email contains educational content aimed at preparing medical professionals for AI-driven medicine, but does not contain any specific requests or tasks for the recipient.",
+        "priority": "MEDIUM",
+        "action_required": "NO",
+        "unread_days": 1.973
+      },
+      "monitor_email": {
+        "subject": "Digital Health Weekly: Preparing for AI in Medicine",
+        "monitoring_reason": "The saved analysis indicates that no response is required.",
+        "priority": "MEDIUM",
+        "action_taken": "None; email remains for user review."
+      }
+    }
+  },
+  {
+    "email_index": 3,
+    "subject": "Your Weekend Offers Are Here!",
+    "selected_tools": [
+      "review_email",
+      "monitor_email"
+    ],
+    "tool_results": {
+      "review_email": {
+        "subject": "Your Weekend Offers Are Here!",
+        "analysis": "Type: PROMOTIONAL\nPriority: MEDIUM\nAction Required: NO\nDeadline: Not specified\nKey Request: Shop now\nReason: The email is purely promotional with no specific tasks or requests directed at the recipient.",
+        "priority": "MEDIUM",
+        "action_required": "NO",
+        "unread_days": 1.826
+      },
+      "monitor_email": {
+        "subject": "Your Weekend Offers Are Here!",
+        "monitoring_reason": "The saved analysis indicates that no response is required.",
+        "priority": "MEDIUM",
+        "action_taken": "None; email remains for user review."
+      }
+    }
+  },
+  {
+    "email_index": 1,
+    "subject": "Office Wi-Fi Maintenance Scheduled for Saturday, October 24",
+    "selected_tools": [
+      "review_email",
+      "monitor_email"
+    ],
+    "tool_results": {
+      "review_email": {
+        "subject": "Office Wi-Fi Maintenance Scheduled for Saturday, October 24",
+        "analysis": "Type: INFORMATIONAL\nPriority: MEDIUM\nAction Required: NO\nDeadline: Not specified\nKey Request: No specific request detected\nReason: The email provides general information about scheduled Wi-Fi maintenance without requiring any specific action from the recipients.",
+        "priority": "MEDIUM",
+        "action_required": "NO",
+        "unread_days": 1.824
+      },
+      "monitor_email": {
+        "subject": "Office Wi-Fi Maintenance Scheduled for Saturday, October 24",
+        "monitoring_reason": "The saved analysis indicates that no response is required.",
+        "priority": "MEDIUM",
+        "action_taken": "None; email remains for user review."
+      }
+    }
+  },
+  {
+    "email_index": 6,
+    "subject": "Thanks for the dataset files",
+    "selected_tools": [
+      "review_email",
+      "monitor_email"
+    ],
+    "tool_results": {
+      "review_email": {
+        "subject": "Thanks for the dataset files",
+        "analysis": "Type: INFORMATIONAL\nPriority: LOW\nAction Required: NO\nDeadline: Not specified\nKey Request: No specific request detected\nReason: The email contains general information about receiving and opening dataset files without any specific tasks or requests.",
+        "priority": "LOW",
+        "action_required": "NO",
+        "unread_days": 1.828
+      },
+      "monitor_email": {
+        "subject": "Thanks for the dataset files",
+        "monitoring_reason": "The saved analysis indicates that no response is required.",
+        "priority": "LOW",
+        "action_taken": "None; email remains for user review."
+      }
+    }
   }
 ]

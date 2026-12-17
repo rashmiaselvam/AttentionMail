@@ -55,7 +55,9 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-This standalone dashboard uses six fictional emails, twelve manually prepared sample replies and simulated LLM evaluation scores. The agent decision engine is included; tool execution records are illustrative. No live Gmail connection or model inference is required. Sample scores are not measured model performance. Calendar links can open Google Calendar for manual review; the dashboard does not automatically send emails or create Gmail drafts. Reminders are stored locally.
+**Live demo:** [attentionmail.streamlit.app](https://attentionmail.streamlit.app)
+
+This standalone dashboard uses ten fictional emails with replies and Gemma scores saved from the original project run. Names, addresses and draft IDs are placeholders, and the newsletter text was rewritten for the demo. No live Gmail connection or model inference is required. The scores cover 18 replies to six emails and are illustrative, not a benchmark. Calendar links can open Google Calendar for manual review; the dashboard does not automatically send emails or create Gmail drafts. Reminders last for the current browser session only.
 
 ## Screenshots
 

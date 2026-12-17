@@ -1,141 +1,256 @@
 {
   "project": "AttentionMail",
-  "saved_at": "2026-11-27T19:54:34.550894",
-  "source": "Synthetic demonstration data",
-  "email_count": 6,
+  "saved_at": "2026-10-23T14:48:24.393131+00:00",
+  "source": "Saved project emails; no new Gmail messages fetched",
+  "email_count": 10,
   "attention_analysis": [
-    "PRIORITY: HIGH\nACTION REQUIRED: YES\nUnread duration: 2.0 days",
-    "PRIORITY: HIGH\nACTION REQUIRED: YES\nUnread duration: 1.0 days",
-    "PRIORITY: MEDIUM\nACTION REQUIRED: YES\nUnread duration: 1.0 days",
-    "PRIORITY: MEDIUM\nACTION REQUIRED: YES\nUnread duration: 3.0 days",
-    "PRIORITY: LOW\nACTION REQUIRED: NO\nUnread duration: 0.0 days",
-    "PRIORITY: LOW\nACTION REQUIRED: NO\nUnread duration: 0.0 days"
+    "Type: ACTION REQUIRED\nPriority: HIGH\nAction Required: YES\nDeadline: 5:00 PM today\nKey Request: Please confirm your availability to present the project results by 5:00 PM today.\nReason: The email requires a response to confirm the presenter's availability, which is urgent due to the tight deadline of 5:00 PM today.",
+    "Type: INFORMATIONAL\nPriority: MEDIUM\nAction Required: NO\nDeadline: Not specified\nKey Request: No specific request detected\nReason: The email provides general information about scheduled Wi-Fi maintenance without requiring any specific action from the recipients.",
+    "Type: ACTION REQUIRED\nPriority: HIGH\nAction Required: YES\nDeadline: October 24\nKey Request: Please arrange payment by October 24 or contact the accounts team if the payment has already been made.\nReason: The email contains a clear request for payment within a specified deadline, indicating an action is required.",
+    "Type: PROMOTIONAL\nPriority: MEDIUM\nAction Required: NO\nDeadline: Not specified\nKey Request: Shop now\nReason: The email is purely promotional with no specific tasks or requests directed at the recipient.",
+    "Type: ACTION REQUIRED\nPriority: MEDIUM\nAction Required: YES\nDeadline: Not specified\nKey Request: Confirm whether the submitted reimbursement request details are correct, then proceed with processing the request.\nReason: The email requests confirmation of the submitted details and asks for action once confirmed, indicating an action is required.",
+    "Type: ACTION REQUIRED\nPriority: MEDIUM\nAction Required: YES\nDeadline: Before the next review (exact date not specified)\nKey Request: Update the presentation slides with an example explaining how unsupported information in generated replies is handled.\nReason: Meera explicitly requests a slide update before the next review.",
+    "Type: INFORMATIONAL\nPriority: LOW\nAction Required: NO\nDeadline: Not specified\nKey Request: No specific request detected\nReason: The email contains general information about receiving and opening dataset files without any specific tasks or requests.",
+    "Type: ACTION REQUIRED\nPriority: MEDIUM\nAction Required: YES\nDeadline: October 23, 11:00 AM\nKey Request: Schedule the project review meeting and review the latest project updates before attending.\nReason: The email requests scheduling a meeting and reviewing project updates, indicating an action is required.",
+    "Type: ACTION REQUIRED\nPriority: HIGH\nAction Required: YES\nDeadline: October 23\nKey Request: Send me the final project report with results section and conclusion included by tomorrow, October 23.\nReason: The email requests a specific document to be sent by a given date, indicating an action is required.",
+    "Type: INFORMATIONAL\nPriority: MEDIUM\nAction Required: NO\nDeadline: Not specified\nKey Request: None detected\nReason: The email contains educational content aimed at preparing medical professionals for AI-driven medicine, but does not contain any specific requests or tasks for the recipient."
   ],
   "attention_duration": [
     {
       "email_index": 0,
       "is_unread": true,
-      "unread_days": 2.0,
-      "duration_label": "Recently received"
+      "unread_days": 1.823,
+      "duration_label": "1.8 days unread"
     },
     {
       "email_index": 1,
       "is_unread": true,
-      "unread_days": 1.0,
-      "duration_label": "Recently received"
+      "unread_days": 1.824,
+      "duration_label": "1.8 days unread"
     },
     {
       "email_index": 2,
       "is_unread": true,
-      "unread_days": 1.0,
-      "duration_label": "Recently received"
+      "unread_days": 1.825,
+      "duration_label": "1.8 days unread"
     },
     {
       "email_index": 3,
       "is_unread": true,
-      "unread_days": 3.0,
-      "duration_label": "Long pending"
+      "unread_days": 1.826,
+      "duration_label": "1.8 days unread"
     },
     {
       "email_index": 4,
-      "is_unread": false,
-      "unread_days": 0.0,
-      "duration_label": "Recently received"
+      "is_unread": true,
+      "unread_days": 1.826,
+      "duration_label": "1.8 days unread"
     },
     {
       "email_index": 5,
       "is_unread": true,
-      "unread_days": 0.0,
-      "duration_label": "Recently received"
+      "unread_days": 1.827,
+      "duration_label": "1.8 days unread"
+    },
+    {
+      "email_index": 6,
+      "is_unread": true,
+      "unread_days": 1.828,
+      "duration_label": "1.8 days unread"
+    },
+    {
+      "email_index": 7,
+      "is_unread": true,
+      "unread_days": 1.829,
+      "duration_label": "1.8 days unread"
+    },
+    {
+      "email_index": 8,
+      "is_unread": true,
+      "unread_days": 1.829,
+      "duration_label": "1.8 days unread"
+    },
+    {
+      "email_index": 9,
+      "is_unread": true,
+      "unread_days": 1.973,
+      "duration_label": "2.0 days unread"
     }
   ],
   "combined_attention": [
     {
-      "subject": "Urgent: Client presentation confirmation",
-      "analysis": "PRIORITY: HIGH\nACTION REQUIRED: YES\nUnread duration: 2.0 days",
+      "subject": "Urgent: Please Confirm the Client Presentation",
+      "analysis": "Type: ACTION REQUIRED\nPriority: HIGH\nAction Required: YES\nDeadline: 5:00 PM today\nKey Request: Please confirm your availability to present the project results by 5:00 PM today.\nReason: The email requires a response to confirm the presenter's availability, which is urgent due to the tight deadline of 5:00 PM today.",
       "is_unread": true,
-      "unread_days": 2.0,
-      "duration_label": "Recently received",
+      "unread_days": 1.823,
+      "duration_label": "1.8 days unread",
       "content_priority": "HIGH",
       "action_required": "YES",
       "combined_attention_status": "HIGH"
     },
     {
-      "subject": "Project report submission",
-      "analysis": "PRIORITY: HIGH\nACTION REQUIRED: YES\nUnread duration: 1.0 days",
+      "subject": "Office Wi-Fi Maintenance Scheduled for Saturday, October 24",
+      "analysis": "Type: INFORMATIONAL\nPriority: MEDIUM\nAction Required: NO\nDeadline: Not specified\nKey Request: No specific request detected\nReason: The email provides general information about scheduled Wi-Fi maintenance without requiring any specific action from the recipients.",
       "is_unread": true,
-      "unread_days": 1.0,
-      "duration_label": "Recently received",
+      "unread_days": 1.824,
+      "duration_label": "1.8 days unread",
+      "content_priority": "MEDIUM",
+      "action_required": "NO",
+      "combined_attention_status": "MEDIUM"
+    },
+    {
+      "subject": "Invoice Overdue Reminder - INV - 2048 - 12,500",
+      "analysis": "Type: ACTION REQUIRED\nPriority: HIGH\nAction Required: YES\nDeadline: October 24\nKey Request: Please arrange payment by October 24 or contact the accounts team if the payment has already been made.\nReason: The email contains a clear request for payment within a specified deadline, indicating an action is required.",
+      "is_unread": true,
+      "unread_days": 1.825,
+      "duration_label": "1.8 days unread",
       "content_priority": "HIGH",
       "action_required": "YES",
       "combined_attention_status": "HIGH"
     },
     {
-      "subject": "Invitation to project review meeting",
-      "analysis": "PRIORITY: MEDIUM\nACTION REQUIRED: YES\nUnread duration: 1.0 days",
+      "subject": "Your Weekend Offers Are Here!",
+      "analysis": "Type: PROMOTIONAL\nPriority: MEDIUM\nAction Required: NO\nDeadline: Not specified\nKey Request: Shop now\nReason: The email is purely promotional with no specific tasks or requests directed at the recipient.",
       "is_unread": true,
-      "unread_days": 1.0,
-      "duration_label": "Recently received",
+      "unread_days": 1.826,
+      "duration_label": "1.8 days unread",
+      "content_priority": "MEDIUM",
+      "action_required": "NO",
+      "combined_attention_status": "MEDIUM"
+    },
+    {
+      "subject": "Reimbursement Request Confirmation",
+      "analysis": "Type: ACTION REQUIRED\nPriority: MEDIUM\nAction Required: YES\nDeadline: Not specified\nKey Request: Confirm whether the submitted reimbursement request details are correct, then proceed with processing the request.\nReason: The email requests confirmation of the submitted details and asks for action once confirmed, indicating an action is required.",
+      "is_unread": true,
+      "unread_days": 1.826,
+      "duration_label": "1.8 days unread",
       "content_priority": "MEDIUM",
       "action_required": "YES",
       "combined_attention_status": "MEDIUM"
     },
     {
-      "subject": "Request for document approval",
-      "analysis": "PRIORITY: MEDIUM\nACTION REQUIRED: YES\nUnread duration: 3.0 days",
+      "subject": "New Project Demo",
+      "analysis": "Type: ACTION REQUIRED\nPriority: MEDIUM\nAction Required: YES\nDeadline: Before the next review (exact date not specified)\nKey Request: Update the presentation slides with an example explaining how unsupported information in generated replies is handled.\nReason: Meera explicitly requests a slide update before the next review.",
       "is_unread": true,
-      "unread_days": 3.0,
-      "duration_label": "Long pending",
+      "unread_days": 1.827,
+      "duration_label": "1.8 days unread",
       "content_priority": "MEDIUM",
       "action_required": "YES",
       "combined_attention_status": "MEDIUM"
     },
     {
-      "subject": "Monthly technology newsletter",
-      "analysis": "PRIORITY: LOW\nACTION REQUIRED: NO\nUnread duration: 0.0 days",
-      "is_unread": false,
-      "unread_days": 0.0,
-      "duration_label": "Recently received",
+      "subject": "Thanks for the dataset files",
+      "analysis": "Type: INFORMATIONAL\nPriority: LOW\nAction Required: NO\nDeadline: Not specified\nKey Request: No specific request detected\nReason: The email contains general information about receiving and opening dataset files without any specific tasks or requests.",
+      "is_unread": true,
+      "unread_days": 1.828,
+      "duration_label": "1.8 days unread",
       "content_priority": "LOW",
       "action_required": "NO",
       "combined_attention_status": "LOW"
     },
     {
-      "subject": "Congratulations! Claim your reward",
-      "analysis": "PRIORITY: LOW\nACTION REQUIRED: NO\nUnread duration: 0.0 days",
+      "subject": "Project Review Meeting - Friday, October 23, at 11:00 AM",
+      "analysis": "Type: ACTION REQUIRED\nPriority: MEDIUM\nAction Required: YES\nDeadline: October 23, 11:00 AM\nKey Request: Schedule the project review meeting and review the latest project updates before attending.\nReason: The email requests scheduling a meeting and reviewing project updates, indicating an action is required.",
       "is_unread": true,
-      "unread_days": 0.0,
-      "duration_label": "Recently received",
-      "content_priority": "LOW",
+      "unread_days": 1.829,
+      "duration_label": "1.8 days unread",
+      "content_priority": "MEDIUM",
+      "action_required": "YES",
+      "combined_attention_status": "MEDIUM"
+    },
+    {
+      "subject": "Final Project Report Request",
+      "analysis": "Type: ACTION REQUIRED\nPriority: HIGH\nAction Required: YES\nDeadline: October 23\nKey Request: Send me the final project report with results section and conclusion included by tomorrow, October 23.\nReason: The email requests a specific document to be sent by a given date, indicating an action is required.",
+      "is_unread": true,
+      "unread_days": 1.829,
+      "duration_label": "1.8 days unread",
+      "content_priority": "HIGH",
+      "action_required": "YES",
+      "combined_attention_status": "HIGH"
+    },
+    {
+      "subject": "Digital Health Weekly: Preparing for AI in Medicine",
+      "analysis": "Type: INFORMATIONAL\nPriority: MEDIUM\nAction Required: NO\nDeadline: Not specified\nKey Request: None detected\nReason: The email contains educational content aimed at preparing medical professionals for AI-driven medicine, but does not contain any specific requests or tasks for the recipient.",
+      "is_unread": true,
+      "unread_days": 1.973,
+      "duration_label": "2.0 days unread",
+      "content_priority": "MEDIUM",
       "action_required": "NO",
-      "combined_attention_status": "LOW"
+      "combined_attention_status": "MEDIUM"
     }
   ],
   "reply_results": {
     "0": {
-      "Professional": "Thank you for reaching out. I confirm my availability for the client presentation.",
-      "Friendly": "Thanks for checking! I'll be available for the presentation.",
-      "Concise": "Confirmed. I will attend."
-    },
-    "1": {
-      "Professional": "Thank you for the reminder. I will submit the final report before the specified deadline.",
-      "Friendly": "Thanks for the reminder! I'll send the report on time.",
-      "Concise": "The report will be submitted on time."
+      "Professional": "Thank you for the reminder, Vikram. I will check my schedule and get back to you by 5:00 PM today.",
+      "Friendly": "Hi Vikram,\n\nI'll check my schedule and get back to you by 5 PM today. Thanks!\n\nBest,\nRashmi",
+      "Concise": "I will check my schedule and get back to you by 5:00 PM today."
     },
     "2": {
-      "Professional": "Thank you for the invitation. I am available for the proposed project review meeting.",
-      "Friendly": "Sounds good! I'll join the project review.",
-      "Concise": "Available for the meeting."
+      "Professional": "Thank you for the reminder regarding invoice INV-2048. I will check the payment status before responding.",
+      "Friendly": "Thank you for the reminder. I'll check the payment status and get back to you.",
+      "Concise": "Thank you for the reminder. I will check the payment status."
     },
-    "3": {
-      "Professional": "Thank you for sharing the proposal. I will review the document and provide my feedback.",
-      "Friendly": "Thanks for sending this over! I'll review it shortly.",
-      "Concise": "I will review and respond."
+    "4": {
+      "Professional": "Thank you for following up. I will review the submitted details before confirming the reimbursement request.",
+      "Friendly": "Thanks for following up. I'll review the submitted details before confirming.",
+      "Concise": "Thank you for following up. I will review the submitted details."
+    },
+    "5": {
+      "Professional": "Thank you for the feedback. I've noted the suggestion to include an example of how unsupported information in generated replies is handled.",
+      "Friendly": "Thanks for the feedback. I've noted the suggestion about handling unsupported information in generated replies.",
+      "Concise": "Thank you for the feedback. I've noted the suggested example about unsupported information in generated replies."
+    },
+    "7": {
+      "Professional": "Thank you for the meeting details. I will check my calendar before confirming my availability for October 23 at 11:00 AM.",
+      "Friendly": "Thanks for the meeting details. I'll check my calendar and confirm my availability.",
+      "Concise": "Thank you. I will check my availability before confirming."
+    },
+    "8": {
+      "Professional": "Thank you for the reminder. I've noted that the final report should include the results section and conclusion.",
+      "Friendly": "Thanks for the reminder. I've noted that the report should include the results section and conclusion.",
+      "Concise": "Acknowledged. I've noted the requested results section and conclusion for the final report."
     }
   },
   "gmail_draft_results": {
-    "saved_at": "2026-11-27T19:54:34.550914",
-    "total_eligible_emails": 4,
-    "verification_results": []
+    "saved_at": "2026-10-23T15:14:48.298577+00:00",
+    "total_eligible_emails": 6,
+    "verification_results": [
+      {
+        "index": 0,
+        "subject": "Urgent: Please Confirm the Client Presentation",
+        "draft_id": "demo-draft-01",
+        "status": "VERIFIED"
+      },
+      {
+        "index": 2,
+        "subject": "Invoice Overdue Reminder - INV - 2048 - 12,500",
+        "draft_id": "demo-draft-03",
+        "status": "VERIFIED"
+      },
+      {
+        "index": 4,
+        "subject": "Reimbursement Request Confirmation",
+        "draft_id": "demo-draft-05",
+        "status": "VERIFIED"
+      },
+      {
+        "index": 5,
+        "subject": "New Project Demo",
+        "draft_id": "demo-draft-06",
+        "status": "VERIFIED"
+      },
+      {
+        "index": 7,
+        "subject": "Project Review Meeting - Friday, October 23, at 11:00 AM",
+        "draft_id": "demo-draft-08",
+        "status": "VERIFIED"
+      },
+      {
+        "index": 8,
+        "subject": "Final Project Report Request",
+        "draft_id": "demo-draft-09",
+        "status": "VERIFIED"
+      }
+    ]
   }
 }

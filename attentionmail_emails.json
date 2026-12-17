@@ -1,314 +1,242 @@
 [
   {
-    "id": "demo_001",
-    "from": "sender1@example.com",
-    "to": "demo@example.com",
-    "subject": "Urgent: Client presentation confirmation",
-    "message": "Please confirm your availability for the client presentation.",
-    "spam_ham": "ham",
+    "id": "demo-email-01",
+    "from": "Vikram <vikram@example.com>",
+    "to": "Rashmi <rashmi@example.com>",
+    "subject": "Urgent: Please Confirm the Client Presentation",
+    "message": "Hi Rashmi,\r\nThe client presentation is scheduled for tomorrow at 2:00 PM, but I still\r need confirmation that you will present the project results.\r\nPlease reply by 5:00 PM today so I can finalize the agenda and inform the\r client.\r\nIf you are unavailable, let me know immediately so we can arrange an\r alternative.\r\n\r\nThanks,\r\nVikram",
+    "spam_ham": "HAM",
     "is_unread": true,
-    "received_time": "2026-11-25T19:53:57.596547",
+    "received_time": "2026-10-21T18:51:03+00:00",
+    "unread_days": 1.8,
+    "analysis": "Type: ACTION REQUIRED\nPriority: HIGH\nAction Required: YES\nDeadline: 5:00 PM today\nKey Request: Please confirm your availability to present the project results by 5:00 PM today.\nReason: The email requires a response to confirm the presenter's availability, which is urgent due to the tight deadline of 5:00 PM today.",
+    "attention_summary": {
+      "attention_level": "🔴 HIGH ATTENTION",
+      "unread_info": "Unread for 1.8 days"
+    },
+    "generated_replies": {
+      "Professional": "Thank you for the reminder, Vikram. I will check my schedule and get back to you by 5:00 PM today.",
+      "Friendly": "Hi Vikram,\n\nI'll check my schedule and get back to you by 5 PM today. Thanks!\n\nBest,\nRashmi",
+      "Concise": "I will check my schedule and get back to you by 5:00 PM today."
+    },
+    "generated_reply": "Hi Vikram,\n\nI'll check my schedule and get back to you by 5 PM today. Thanks!\n\nBest,\nRashmi",
+    "selected_reply_style": "Friendly",
+    "draft_id": "demo-draft-01",
+    "draft_status": "CREATED",
+    "response_intent": "Need to check"
+  },
+  {
+    "id": "demo-email-02",
+    "from": "IT Support <it-support@example.com>",
+    "to": "Rashmi <rashmi@example.com>",
+    "subject": "Office Wi-Fi Maintenance Scheduled for Saturday, October 24",
+    "message": "Hello Everyone,\r\nPlease be informed that office Wi-Fi maintenance is planned for Saturday,\r\nOctober 24, from 8:00 AM to 9:00 AM.\r\nConnectivity may be interrupted during this period.\r\nNo action is required from employees.\r\nWe will send another notification if the schedule changes.\r\n\r\nRegards,\r\nIT Support",
+    "spam_ham": "HAM",
+    "is_unread": true,
+    "received_time": "2026-10-21T18:49:00+00:00",
+    "unread_days": 1.8,
+    "analysis": "Type: INFORMATIONAL\nPriority: MEDIUM\nAction Required: NO\nDeadline: Not specified\nKey Request: No specific request detected\nReason: The email provides general information about scheduled Wi-Fi maintenance without requiring any specific action from the recipients.",
+    "attention_summary": {
+      "attention_level": "🟢 LOW ATTENTION",
+      "unread_info": "Unread for 1.8 days"
+    },
+    "generated_replies": {},
+    "generated_reply": "NO_REPLY_REQUIRED",
+    "selected_reply_style": "Professional",
+    "draft_id": null,
+    "response_intent": "Need to check"
+  },
+  {
+    "id": "demo-email-03",
+    "from": "Accounts Receivable <accounts@example.com>",
+    "to": "Rashmi <rashmi@example.com>",
+    "subject": "Invoice Overdue Reminder - INV - 2048 - 12,500",
+    "message": "Dear Rashmi,\r\nOur records indicate that invoice INV-2048 for ₹12,500 was due on October\r 20 and remains unpaid.\r\nPlease arrange payment by October 24 or contact our accounts team if the\r payment has already been made.\r\nIf you believe this notice was sent in error, please share the transaction\r reference for verification.\r\n\r\nRegards,\r\nAccounts Receivable",
+    "spam_ham": "HAM",
+    "is_unread": true,
+    "received_time": "2026-10-21T18:48:00+00:00",
+    "unread_days": 1.8,
+    "analysis": "Type: ACTION REQUIRED\nPriority: HIGH\nAction Required: YES\nDeadline: October 24\nKey Request: Please arrange payment by October 24 or contact the accounts team if the payment has already been made.\nReason: The email contains a clear request for payment within a specified deadline, indicating an action is required.",
+    "attention_summary": {
+      "attention_level": "🟠 ACTION REQUIRED",
+      "unread_info": "Unread for 1.8 days"
+    },
+    "generated_replies": {
+      "Professional": "Thank you for the reminder regarding invoice INV-2048. I will check the payment status before responding.",
+      "Friendly": "Thank you for the reminder. I'll check the payment status and get back to you.",
+      "Concise": "Thank you for the reminder. I will check the payment status."
+    },
+    "generated_reply": "Thank you for the reminder regarding invoice INV-2048. I will check the payment status before responding.",
+    "selected_reply_style": "Professional",
+    "draft_id": "demo-draft-03",
+    "draft_status": "CREATED",
+    "response_intent": "Need to check"
+  },
+  {
+    "id": "demo-email-04",
+    "from": "The Offers Team <offers@example.com>",
+    "to": "Rashmi <rashmi@example.com>",
+    "subject": "Your Weekend Offers Are Here!",
+    "message": "Hello,\r\nOur weekend sale starts today!\r\nEnjoy up to 30% off selected products, plus free delivery on orders above\r ₹999.\r\nBrowse the latest collections and discover limited-time offers before the\r sale ends on Sunday.\r\n\r\nShop now,\r\nThe Offers Team",
+    "spam_ham": "HAM",
+    "is_unread": true,
+    "received_time": "2026-10-21T18:47:03+00:00",
+    "unread_days": 1.8,
+    "analysis": "Type: PROMOTIONAL\nPriority: MEDIUM\nAction Required: NO\nDeadline: Not specified\nKey Request: Shop now\nReason: The email is purely promotional with no specific tasks or requests directed at the recipient.",
+    "attention_summary": {
+      "attention_level": "🟢 LOW ATTENTION",
+      "unread_info": "Unread for 1.8 days"
+    },
+    "generated_replies": {},
+    "generated_reply": "NO_REPLY_REQUIRED",
+    "selected_reply_style": "Professional",
+    "draft_id": null,
+    "response_intent": "Need to check"
+  },
+  {
+    "id": "demo-email-05",
+    "from": "Finance Team <finance@example.com>",
+    "to": "Rashmi <rashmi@example.com>",
+    "subject": "Reimbursement Request Confirmation",
+    "message": "Hello Rashmi,\r\nI am following up on the reimbursement request submitted last week. We have\r not yet received your approval confirmation.\r\nCould you please confirm whether the submitted details are correct?\r\nOnce we receive your confirmation, we can proceed with processing the\r request.\r\n\r\nThank you,\r\nFinance Team",
+    "spam_ham": "HAM",
+    "is_unread": true,
+    "received_time": "2026-10-21T18:45:59+00:00",
+    "unread_days": 1.8,
+    "analysis": "Type: ACTION REQUIRED\nPriority: MEDIUM\nAction Required: YES\nDeadline: Not specified\nKey Request: Confirm whether the submitted reimbursement request details are correct, then proceed with processing the request.\nReason: The email requests confirmation of the submitted details and asks for action once confirmed, indicating an action is required.",
+    "attention_summary": {
+      "attention_level": "🟠 ACTION REQUIRED",
+      "unread_info": "Unread for 1.8 days"
+    },
+    "generated_replies": {
+      "Professional": "Thank you for following up. I will review the submitted details before confirming the reimbursement request.",
+      "Friendly": "Thanks for following up. I'll review the submitted details before confirming.",
+      "Concise": "Thank you for following up. I will review the submitted details."
+    },
+    "generated_reply": "Thank you for following up. I will review the submitted details before confirming the reimbursement request.",
+    "selected_reply_style": "Professional",
+    "draft_id": "demo-draft-05",
+    "draft_status": "CREATED",
+    "response_intent": "Need to check"
+  },
+  {
+    "id": "demo-email-06",
+    "from": "Meera <meera@example.com>",
+    "to": "Rashmi <rashmi@example.com>",
+    "subject": "New Project Demo",
+    "message": "Hi Rashmi,\r\nI reviewed your latest project demo. The overall workflow is easy to\r follow, and the email prioritization concept is useful.\r\nOne suggestion: please explain how the system handles emails when the\r generated reply contains information that is not supported by the original\r message.\r\nAdding a short example to the presentation would make this clearer.\r\nCould you update the slides before the next review?\r\nThanks, Meera",
+    "spam_ham": "HAM",
+    "is_unread": true,
+    "received_time": "2026-10-21T18:44:59+00:00",
+    "unread_days": 1.8,
+    "analysis": "Type: ACTION REQUIRED\nPriority: MEDIUM\nAction Required: YES\nDeadline: Before the next review (exact date not specified)\nKey Request: Update the presentation slides with an example explaining how unsupported information in generated replies is handled.\nReason: Meera explicitly requests a slide update before the next review.",
+    "attention_summary": {
+      "attention_level": "🟠 ACTION REQUIRED",
+      "unread_info": "Unread for 1.8 days"
+    },
+    "generated_replies": {
+      "Professional": "Thank you for the feedback. I've noted the suggestion to include an example of how unsupported information in generated replies is handled.",
+      "Friendly": "Thanks for the feedback. I've noted the suggestion about handling unsupported information in generated replies.",
+      "Concise": "Thank you for the feedback. I've noted the suggested example about unsupported information in generated replies."
+    },
+    "generated_reply": "Thank you for the feedback. I've noted the suggestion to include an example of how unsupported information in generated replies is handled.",
+    "selected_reply_style": "Professional",
+    "draft_id": "demo-draft-06",
+    "draft_status": "CREATED",
+    "response_intent": "Acknowledge request"
+  },
+  {
+    "id": "demo-email-07",
+    "from": "Arun <arun@example.com>",
+    "to": "Rashmi <rashmi@example.com>",
+    "subject": "Thanks for the dataset files",
+    "message": "Hi Rashmi, I received the dataset you shared. The files open correctly, and\r\nI can access all the required columns.\r\nThanks for sending them over.\r\nBest, Arun",
+    "spam_ham": "HAM",
+    "is_unread": true,
+    "received_time": "2026-10-21T18:43:46+00:00",
+    "unread_days": 1.8,
+    "analysis": "Type: INFORMATIONAL\nPriority: LOW\nAction Required: NO\nDeadline: Not specified\nKey Request: No specific request detected\nReason: The email contains general information about receiving and opening dataset files without any specific tasks or requests.",
+    "attention_summary": {
+      "attention_level": "🟢 LOW ATTENTION",
+      "unread_info": "Unread for 1.8 days"
+    },
+    "generated_replies": {},
+    "generated_reply": "NO_REPLY_REQUIRED",
+    "selected_reply_style": "Professional",
+    "draft_id": null,
+    "response_intent": "Need to check"
+  },
+  {
+    "id": "demo-email-08",
+    "from": "Priya <priya@example.com>",
+    "to": "Rashmi <rashmi@example.com>",
+    "subject": "Project Review Meeting - Friday, October 23, at 11:00 AM",
+    "message": "Hi Team, I would like to schedule our project review meeting for Friday,\r\nOctober 23, at 11:00 AM in Conference Room B. We will discuss the current\r progress, outstanding issues, and the next phase of implementation. Please\r review the latest project updates before joining and let me know if you\r cannot attend. Regards, Priya",
+    "spam_ham": "HAM",
+    "is_unread": true,
+    "received_time": "2026-10-21T18:42:51+00:00",
+    "unread_days": 1.8,
+    "analysis": "Type: ACTION REQUIRED\nPriority: MEDIUM\nAction Required: YES\nDeadline: October 23, 11:00 AM\nKey Request: Schedule the project review meeting and review the latest project updates before attending.\nReason: The email requests scheduling a meeting and reviewing project updates, indicating an action is required.",
+    "attention_summary": {
+      "attention_level": "🟢 LOW ATTENTION",
+      "unread_info": "Unread for 1.8 days"
+    },
+    "generated_replies": {
+      "Professional": "Thank you for the meeting details. I will check my calendar before confirming my availability for October 23 at 11:00 AM.",
+      "Friendly": "Thanks for the meeting details. I'll check my calendar and confirm my availability.",
+      "Concise": "Thank you. I will check my availability before confirming."
+    },
+    "generated_reply": "Thank you for the meeting details. I will check my calendar before confirming my availability for October 23 at 11:00 AM.",
+    "selected_reply_style": "Professional",
+    "draft_id": "demo-draft-08",
+    "response_intent": "Need to check",
+    "draft_status": "CREATED"
+  },
+  {
+    "id": "demo-email-09",
+    "from": "Raj <raj@example.com>",
+    "to": "Rashmi <rashmi@example.com>",
+    "subject": "Final Project Report Request",
+    "message": "Hi Rashmi, Could you please send me the final project report by tomorrow,\r\nOctober 23? I need to review the findings before our project review meeting\r on Friday. Please make sure the results section and conclusion are\r included. Let me know if you anticipate any delays. Thanks, Raj",
+    "spam_ham": "HAM",
+    "is_unread": true,
+    "received_time": "2026-10-21T18:42:15+00:00",
+    "unread_days": 1.8,
+    "analysis": "Type: ACTION REQUIRED\nPriority: HIGH\nAction Required: YES\nDeadline: October 23\nKey Request: Send me the final project report with results section and conclusion included by tomorrow, October 23.\nReason: The email requests a specific document to be sent by a given date, indicating an action is required.",
+    "attention_summary": {
+      "attention_level": "🔴 HIGH ATTENTION",
+      "unread_info": "Unread for 1.8 days"
+    },
+    "generated_replies": {
+      "Professional": "Thank you for the reminder. I've noted that the final report should include the results section and conclusion.",
+      "Friendly": "Thanks for the reminder. I've noted that the report should include the results section and conclusion.",
+      "Concise": "Acknowledged. I've noted the requested results section and conclusion for the final report."
+    },
+    "generated_reply": "Thank you for the reminder. I've noted that the final report should include the results section and conclusion.",
+    "selected_reply_style": "Professional",
+    "draft_id": "demo-draft-09",
+    "draft_status": "CREATED",
+    "response_intent": "Acknowledge request"
+  },
+  {
+    "id": "demo-email-10",
+    "from": "Digital Health Weekly <newsletter@example.com>",
+    "to": "Rashmi <rashmi@example.com>",
+    "subject": "Digital Health Weekly: Preparing for AI in Medicine",
+    "message": "Hello,\n\nThis week's issue looks at how medical students and young doctors can prepare for AI in practice.\n\n- The basics: what machine learning can and cannot do in a clinic\n- Checking AI output before acting on it\n- Working with data and engineering teams\n\nNo reply is needed. The next issue arrives on Wednesday.\n\nRegards,\nDigital Health Weekly",
+    "spam_ham": "HAM",
+    "is_unread": true,
+    "received_time": "2026-10-21T15:15:16+00:00",
     "unread_days": 2.0,
-    "analysis": "PRIORITY: HIGH\nACTION REQUIRED: YES\nUnread duration: 2.0 days",
+    "analysis": "Type: INFORMATIONAL\nPriority: MEDIUM\nAction Required: NO\nDeadline: Not specified\nKey Request: None detected\nReason: The email contains educational content aimed at preparing medical professionals for AI-driven medicine, but does not contain any specific requests or tasks for the recipient.",
     "attention_summary": {
-      "attention_level": "HIGH",
-      "unread_info": "2 days"
-    },
-    "generated_replies": {
-      "Professional": "Thank you for reaching out. I confirm my availability for the client presentation.",
-      "Friendly": "Thanks for checking! I'll be available for the presentation.",
-      "Concise": "Confirmed. I will attend."
-    },
-    "generated_reply": "Thank you for reaching out. I confirm my availability for the client presentation.",
-    "selected_reply_style": "Professional",
-    "gemma_evaluation": {
-      "status": "Simulated",
-      "scores": {
-        "Relevance": 5,
-        "Faithfulness": 5,
-        "Action Alignment": 5,
-        "Professionalism": 5,
-        "Conciseness": 4,
-        "Overall": 5
-      },
-      "reason": "Synthetic demonstration only.",
-      "raw_response": ""
-    },
-    "gemma_scores": {
-      "Relevance": 5,
-      "Faithfulness": 5,
-      "Action Alignment": 5,
-      "Professionalism": 5,
-      "Conciseness": 4,
-      "Overall": 5
-    },
-    "agent_decision": {
-      "decision": "REVIEW_REPLY_OPTIONS",
-      "action": "REVIEW_REPLY_OPTIONS",
-      "reason": "Reply options exist; review the preferred draft before creating or sending.",
-      "gemma_scores": {
-        "Relevance": 5,
-        "Faithfulness": 5,
-        "Action Alignment": 5,
-        "Professionalism": 5,
-        "Conciseness": 4,
-        "Overall": 5
-      }
-    },
-    "draft_id": "",
-    "draft_status": "Not created",
-    "response_intent": "Reply",
-    "draft_saved_style": "",
-    "draft_saved_reply": ""
-  },
-  {
-    "id": "demo_002",
-    "from": "sender2@example.com",
-    "to": "demo@example.com",
-    "subject": "Project report submission",
-    "message": "Please submit the final project report by 2026-11-30.",
-    "spam_ham": "ham",
-    "is_unread": true,
-    "received_time": "2026-11-26T19:53:57.596547",
-    "unread_days": 1.0,
-    "analysis": "PRIORITY: HIGH\nACTION REQUIRED: YES\nUnread duration: 1.0 days",
-    "attention_summary": {
-      "attention_level": "HIGH",
-      "unread_info": "1 days"
-    },
-    "generated_replies": {
-      "Professional": "Thank you for the reminder. I will submit the final report before the specified deadline.",
-      "Friendly": "Thanks for the reminder! I'll send the report on time.",
-      "Concise": "The report will be submitted on time."
-    },
-    "generated_reply": "Thank you for the reminder. I will submit the final report before the specified deadline.",
-    "selected_reply_style": "Professional",
-    "gemma_evaluation": {
-      "status": "Simulated",
-      "scores": {
-        "Relevance": 5,
-        "Faithfulness": 5,
-        "Action Alignment": 5,
-        "Professionalism": 5,
-        "Conciseness": 4,
-        "Overall": 5
-      },
-      "reason": "Synthetic demonstration only.",
-      "raw_response": ""
-    },
-    "gemma_scores": {
-      "Relevance": 5,
-      "Faithfulness": 5,
-      "Action Alignment": 5,
-      "Professionalism": 5,
-      "Conciseness": 4,
-      "Overall": 5
-    },
-    "agent_decision": {
-      "decision": "REVIEW_REPLY_OPTIONS",
-      "action": "REVIEW_REPLY_OPTIONS",
-      "reason": "Reply options exist; review the preferred draft before creating or sending.",
-      "gemma_scores": {
-        "Relevance": 5,
-        "Faithfulness": 5,
-        "Action Alignment": 5,
-        "Professionalism": 5,
-        "Conciseness": 4,
-        "Overall": 5
-      }
-    },
-    "draft_id": "",
-    "draft_status": "Not created",
-    "response_intent": "Reply",
-    "draft_saved_style": "",
-    "draft_saved_reply": ""
-  },
-  {
-    "id": "demo_003",
-    "from": "sender3@example.com",
-    "to": "demo@example.com",
-    "subject": "Invitation to project review meeting",
-    "message": "Can we schedule a project review on 2026-11-30 at 10 AM?",
-    "spam_ham": "ham",
-    "is_unread": true,
-    "received_time": "2026-11-26T19:53:57.596547",
-    "unread_days": 1.0,
-    "analysis": "PRIORITY: MEDIUM\nACTION REQUIRED: YES\nUnread duration: 1.0 days",
-    "attention_summary": {
-      "attention_level": "MEDIUM",
-      "unread_info": "1 days"
-    },
-    "generated_replies": {
-      "Professional": "Thank you for the invitation. I am available for the proposed project review meeting.",
-      "Friendly": "Sounds good! I'll join the project review.",
-      "Concise": "Available for the meeting."
-    },
-    "generated_reply": "Thank you for the invitation. I am available for the proposed project review meeting.",
-    "selected_reply_style": "Professional",
-    "gemma_evaluation": {
-      "status": "Simulated",
-      "scores": {
-        "Relevance": 5,
-        "Faithfulness": 5,
-        "Action Alignment": 5,
-        "Professionalism": 5,
-        "Conciseness": 4,
-        "Overall": 5
-      },
-      "reason": "Synthetic demonstration only.",
-      "raw_response": ""
-    },
-    "gemma_scores": {
-      "Relevance": 5,
-      "Faithfulness": 5,
-      "Action Alignment": 5,
-      "Professionalism": 5,
-      "Conciseness": 4,
-      "Overall": 5
-    },
-    "agent_decision": {
-      "decision": "REVIEW_REPLY_OPTIONS",
-      "action": "REVIEW_REPLY_OPTIONS",
-      "reason": "Reply options exist; review the preferred draft before creating or sending.",
-      "gemma_scores": {
-        "Relevance": 5,
-        "Faithfulness": 5,
-        "Action Alignment": 5,
-        "Professionalism": 5,
-        "Conciseness": 4,
-        "Overall": 5
-      }
-    },
-    "draft_id": "",
-    "draft_status": "Not created",
-    "response_intent": "Reply",
-    "draft_saved_style": "",
-    "draft_saved_reply": ""
-  },
-  {
-    "id": "demo_004",
-    "from": "sender4@example.com",
-    "to": "demo@example.com",
-    "subject": "Request for document approval",
-    "message": "Please review and approve the attached proposal.",
-    "spam_ham": "ham",
-    "is_unread": true,
-    "received_time": "2026-11-24T19:53:57.596547",
-    "unread_days": 3.0,
-    "analysis": "PRIORITY: MEDIUM\nACTION REQUIRED: YES\nUnread duration: 3.0 days",
-    "attention_summary": {
-      "attention_level": "MEDIUM",
-      "unread_info": "3 days"
-    },
-    "generated_replies": {
-      "Professional": "Thank you for sharing the proposal. I will review the document and provide my feedback.",
-      "Friendly": "Thanks for sending this over! I'll review it shortly.",
-      "Concise": "I will review and respond."
-    },
-    "generated_reply": "Thank you for sharing the proposal. I will review the document and provide my feedback.",
-    "selected_reply_style": "Professional",
-    "gemma_evaluation": {
-      "status": "Simulated",
-      "scores": {
-        "Relevance": 5,
-        "Faithfulness": 5,
-        "Action Alignment": 5,
-        "Professionalism": 5,
-        "Conciseness": 4,
-        "Overall": 5
-      },
-      "reason": "Synthetic demonstration only.",
-      "raw_response": ""
-    },
-    "gemma_scores": {
-      "Relevance": 5,
-      "Faithfulness": 5,
-      "Action Alignment": 5,
-      "Professionalism": 5,
-      "Conciseness": 4,
-      "Overall": 5
-    },
-    "agent_decision": {
-      "decision": "REVIEW_REPLY_OPTIONS",
-      "action": "REVIEW_REPLY_OPTIONS",
-      "reason": "Reply options exist; review the preferred draft before creating or sending.",
-      "gemma_scores": {
-        "Relevance": 5,
-        "Faithfulness": 5,
-        "Action Alignment": 5,
-        "Professionalism": 5,
-        "Conciseness": 4,
-        "Overall": 5
-      }
-    },
-    "draft_id": "",
-    "draft_status": "Not created",
-    "response_intent": "Reply",
-    "draft_saved_style": "",
-    "draft_saved_reply": ""
-  },
-  {
-    "id": "demo_005",
-    "from": "sender5@example.com",
-    "to": "demo@example.com",
-    "subject": "Monthly technology newsletter",
-    "message": "Here are this month's latest developments in AI.",
-    "spam_ham": "ham",
-    "is_unread": false,
-    "received_time": "2026-11-27T19:53:57.596547",
-    "unread_days": 0.0,
-    "analysis": "PRIORITY: LOW\nACTION REQUIRED: NO\nUnread duration: 0.0 days",
-    "attention_summary": {
-      "attention_level": "LOW",
-      "unread_info": "0 days"
+      "attention_level": "🟢 LOW ATTENTION",
+      "unread_info": "Unread for 2.0 days"
     },
     "generated_replies": {},
-    "generated_reply": "",
-    "selected_reply_style": "",
-    "gemma_evaluation": {},
-    "gemma_scores": {},
-    "agent_decision": {
-      "decision": "MONITOR",
-      "action": "MONITOR",
-      "reason": "No response action was identified by the existing analysis.",
-      "gemma_scores": {}
-    },
-    "draft_id": "",
-    "draft_status": "Not created",
-    "response_intent": "",
-    "draft_saved_style": "",
-    "draft_saved_reply": ""
-  },
-  {
-    "id": "demo_006",
-    "from": "sender6@example.com",
-    "to": "demo@example.com",
-    "subject": "Congratulations! Claim your reward",
-    "message": "You have won a cash prize. Claim your reward immediately.",
-    "spam_ham": "spam",
-    "is_unread": true,
-    "received_time": "2026-11-27T19:53:57.596547",
-    "unread_days": 0.0,
-    "analysis": "PRIORITY: LOW\nACTION REQUIRED: NO\nUnread duration: 0.0 days",
-    "attention_summary": {
-      "attention_level": "LOW",
-      "unread_info": "0 days"
-    },
-    "generated_replies": {},
-    "generated_reply": "",
-    "selected_reply_style": "",
-    "gemma_evaluation": {},
-    "gemma_scores": {},
-    "agent_decision": {
-      "decision": "MONITOR",
-      "action": "MONITOR",
-      "reason": "No response action was identified by the existing analysis.",
-      "gemma_scores": {}
-    },
-    "draft_id": "",
-    "draft_status": "Not created",
-    "response_intent": "",
-    "draft_saved_style": "",
-    "draft_saved_reply": ""
+    "generated_reply": "NO_REPLY_REQUIRED",
+    "selected_reply_style": "Professional",
+    "draft_id": null,
+    "response_intent": "Need to check"
   }
 ]
