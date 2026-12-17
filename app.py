@@ -167,7 +167,7 @@ def get_priority(email):
 REMINDER_FILE = BASE_DIR / "attentionmail_followup_reminders.json"
 
 def load_reminders():
-    data = load_json(REMINDER_FILE.name, [])
+    data = st.session_state.get("reminders", [])
     if not isinstance(data, list):
         return []
     # Keep completed history, but show only the most recently saved active
@@ -192,10 +192,7 @@ def load_reminders():
     return completed + list(active_by_email.values())
 
 def save_reminders(records):
-    # Atomic write to preserve reminders across Streamlit reruns/restarts.
-    temp = REMINDER_FILE.with_suffix(".json.tmp")
-    temp.write_text(json.dumps(records, indent=2, ensure_ascii=False), encoding="utf-8")
-    os.replace(temp, REMINDER_FILE)
+    st.session_state["reminders"] = records
 
 def reminder_key(email):
     return str(email.get("id") or norm_subject(email.get("subject")))
